@@ -1,0 +1,33 @@
+version: '3'
+
+vars:
+  MAIN: ren
+
+tasks:
+  default:
+    deps: [build]
+
+  build:
+    desc: Compile {{.MAIN}}.pdf
+    sources:
+      - '*.tex'
+      - thebib.bib
+    generates:
+      - '{{.MAIN}}.pdf'
+    cmds:
+      - latexmk -pdf -bibtex -interaction=nonstopmode -halt-on-error {{.MAIN}}.tex
+
+  watch:
+    desc: Recompile on change
+    cmds:
+      - latexmk -pdf -bibtex -pvc -interaction=nonstopmode {{.MAIN}}.tex
+
+  clean:
+    desc: Remove auxiliary files
+    cmds:
+      - latexmk -c {{.MAIN}}.tex
+
+  distclean:
+    desc: Remove auxiliary files and the PDF
+    cmds:
+      - latexmk -C {{.MAIN}}.tex
