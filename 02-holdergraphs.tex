@@ -1,5 +1,5 @@
 \subsection{Hölder's formula}
-Given a square-free integer $n$, a prime factor $p$ and a subset $\pi$ of its prime factors, we let $v(p, \pi)$ be the number of $q$ in $\pi$ such that $q \equiv 1 \Mod{p}$.
+Given a squarefree integer $n$, a prime factor $p$ and a subset $\pi$ of its prime factors, we let $v(p, \pi)$ be the number of $q$ in $\pi$ such that $q \equiv 1 \Mod{p}$.
 In this case, we say that $p$ is \textbf{related} to $q$, and $p$ and $q$ are related.
 We also let $\Gamma$ be the set of all prime factors of $n$.
 \mbox{Then we have}
@@ -11,12 +11,12 @@ We also let $\Gamma$ be the set of all prime factors of $n$.
 \begin{proof} See {\cite[Thm.~5.1]{gnumoas}}.
 \end{proof}
 
-It is therefore natural to define the \emph{\hg{1}} $\Gamma = \Gamma(n)$ of a square-free integer $n$ to be the unlabeled directed graph whose vertices are the prime factors, and where we have an edge $p \to q$ precisely when $p$ is related to $q$.
+It is therefore natural to define the \emph{\hg{1}} $\Gamma = \Gamma(n)$ of a squarefree integer $n$ to be the unlabeled directed graph whose vertices are the prime factors, and where we have an edge $p \to q$ precisely when $p$ is related to $q$.
 Observe also that when the out-degree of every vertex is at most 1, $g(n)$ depends solely on the shape of the \hg{1}, and therefore we are justified in speaking of $g(\Gamma)$.
 We call both $n$ and $\Gamma$ \emph{regular} in this case.
 We will occasionally treat directed acyclic graphs $\Gamma$ where we only know the \emph{labels}, or the numerical values, of the vertices whose out-degree exceeds $1$.
 In this case, we can still speak of $g(\Gamma)$ without ambiguity, as it will be independent of the labels of the rest of the vertices.
-We also observe that Dirichlet's theorem on arithmetic progressions implies that a given (unlabeled) directed acyclic graph is always realizable as the \hg{1} of some odd square-free integer.
+We also observe that Dirichlet's theorem on arithmetic progressions implies that a given (unlabeled) directed acyclic graph is always realizable as the \hg{1} of some odd squarefree integer.
 
 We generalize this to arbitrary $n = \ufdsh$ as follows: The vertices are now the $p_i^{\alpha_i}$, and an edge $p^\alpha \to q^\beta$ exists precisely when $q^j \equiv 1 \Mod{p^i}$ for some $1 \le i \le \alpha$ and $1 \le j \le \beta$.
 We will call this the \emph{generalized \hg} of $n$, also denoted by $\Gamma(n)$.

@@ -6,7 +6,7 @@ Under the assumption of connectivity, \hthref{euinout} restricts the possible fa
 
 \begin{lem}\thlabel{euclass}
 	Suppose $n$ is admissible and connected.
-Then either $n$ is square-free, or $n$ is a divisor of a number of one of the forms $p^2 q^2 r, p^2 q r s, p^3 qr$.
+Then either $n$ is squarefree, or $n$ is a divisor of a number of one of the forms $p^2 q^2 r, p^2 q r s, p^3 qr$.
 In particular, $\lambda(n) \le 5$.
 \end{lem}
 \begin{proof}
@@ -27,13 +27,13 @@ For the sake of completeness, we briefly re-derive the solutions in $n_1$ and $n
 First, $n_1$ is cube-free and has at most one square factor.
 If it has none, then it must have the graph \tikz[ww] \pic {walk};.
 If it has one, then $n_1 = p^2$.
-Next, if $n_2$ is square-free, \hthref{euinout} forces its graph to be \tikz[ww] \pic {twalk};.
+Next, if $n_2$ is squarefree, \hthref{euinout} forces its graph to be \tikz[ww] \pic {twalk};.
 If it is not, then it is easy to see that it must be of the form $p^2 q$ with $q \dashrightarrow p^2$ and $p, q$ odd.
 \hthref{euppq} asserts that this is also a sufficient condition.
 We summarize the results:
 
 \begin{prop}
-	Suppose $n$ is cyclic free.
+	Suppose $n$ is cyclic-free.
 	\begin{enumerate}
 		\item $g(n) = 2$ if and only if either $n = p^2$ or $n = pq$ where $q \equiv 1 \Mod{p}$.
 		\item $g(n) = 3$ if and only if $n$ is odd, and either $n = p^2 q$ and $q \mid p + 1$, or $n = pqr$ where $q \equiv 1 \Mod{p}$ and $r \equiv 1 \Mod{q}$ but $r \not\equiv 1 \Mod{p}$.
@@ -44,7 +44,7 @@ We summarize the results:
 Let $i(\Gamma), o(\Gamma)$ denote the maximum in- and out-degree of a vertex in a \hg{1} $\Gamma$.
 If $o(\Gamma) = 3$, we get at least $1 + \frac{p^3 - 1}{p - 1} = p^2 + p + 2 \ge 8$.
 It follows that $o(\Gamma) \le 2$, and, for a similar reason, $i(\Gamma) \le 2$.
-We therefore have four cases to consider, which we divde based on the value of $\o(\Gamma)$.
+We therefore have four cases to consider, which we divide based on the value of $o(\Gamma)$.
 
 \case{1} $o(\Gamma) = 1$.
 
@@ -64,7 +64,7 @@ $u \to f_1$ in $K$ instead, yielding $g(K) + g(\tikz[ww] \pic{ewalk};) = 5$.
 However, this graph can only be extended forward, that is, by taking $(K \to f_1) \to f_2$,
 which yields $g(K \to f_1) + g(K) = 4 + 5 = 9$ groups.
 
-We conclude that the only adimssible graph in this case is $K_{VI}$, with $g = 6$.
+We conclude that the only admissible graph in this case is $K_{VI}$, with $g = 6$.
 
 \case{2} $o(\Gamma) = 2$.
 
@@ -80,8 +80,8 @@ If we extend the graph by adding a vertex, then $p = 3$ (since $p = 2$ would imp
 It is easy to see that the only possible extensions are $f \to L$ and $L \to f$. According to \hthref{eustick}, the former yields $2g(L) = 10$ groups, and the latter $5 + 2 = 7$ groups. So we have another admissible case.
 
 
-\subsection{Small non-square-free admissible numbers}
-In this section, we consider non-square-free admissible $n$ with $\lambda(n) \le 4$.
+\subsection{Small non-squarefree admissible numbers}
+In this section, we consider non-squarefree admissible $n$ with $\lambda(n) \le 4$.
 Following {\cite{bettinafour1}}, we list special cases of formulae for $g(p^2 q^2), g(p^2 q r), g(p^2 q) \text{ and } g(p^3 q)$ and analyze them one by one.
 In their notation, $w_r(s)$ is defined to be 1 if $s \mid r$ and 0 otherwise.
 
@@ -153,7 +153,7 @@ Consequently, we must have $k(n) \le 3$ in all admissible cases, with equality i
 
 Assume now that $k(n) > 0$, that is, $n$ is not regular.
 By considering the ``coefficients'' of the $w$-sums in the formula for $k$, we observe that all of them are greater than $3$ except possibly $p - 1$ and $\frac{q - 1}{2}$.
-First, the sum whose coefficient is $(p - 1)$ must vanish, as otherwise would get $D(p)$ as a subgraph.
+First, the sum whose coefficient is $(p - 1)$ must vanish, as otherwise we would get $D(p)$ as a subgraph.
 
 Secondly, we consider $\frac{q - 1}{2}$.
 Our analysis shows that all the summands but $w_{p + 1}(q)w_{r - 1}(q)$ must vanish.
@@ -180,8 +180,8 @@ We now study the effect of adding an edge to these five graphs:
 We conclude that we cannot get an admissible graph with three edges.
 
 
-\subsection{Large non-square-free admissible numbers} 
-Finally, it remains to handle non-square-free admissible $n$ with $\lambda(n) = 5$.
+\subsection{Large non-squarefree admissible numbers} 
+Finally, it remains to handle non-squarefree admissible $n$ with $\lambda(n) = 5$.
 There are three cases to consider.
 
 \case{A} $n = p^3 q r$.
@@ -204,14 +204,14 @@ It is clear that $qrs$ has at most two edges, because otherwise we have $g(qrs) 
 For a set of primes $\alpha$, let $g^{(k)}_\alpha(n)$ denote the number of groups of order $n$,
 with the Sylow subgroups corresponding to at least $k$ primes in $\alpha$ being direct factors (we can omit the superscript if $k = 1$).
 It is clear that \smash{$g_{p, q}(n) = g_p(n) + g_q(n) - g^{(2)}_{\{p, q\}}(n)$}, by the inclusion-exclusion principle.
-Moreover, $g_p(n) = g(p^\nu)g(n/p^\nu)$ where $p^\nu$ is the largest power of $p$ diving $n$.
+Moreover, $g_p(n) = g(p^\nu)g(n/p^\nu)$ where $p^\nu$ is the largest power of $p$ dividing $n$.
 
 The strategy will be to choose a suitable $\alpha$ and use these facts to show that $g_\alpha(n) \ge 7$ for all possible graphs of $n$, and it will be clear that there is a group which has no direct $p$-Sylow subgroup factor for any $p$ in $\alpha$, showing that $g(n) > g_\alpha(n)$.
 
 We need $g(p^2 s)g(qr) + 1 \le 7$, which forces $g(p^2 s) \le 3$.
 By connectivity, $g(p^2 s) = 3$ and thus we have a weak arrow $s \dashrightarrow p^2$.
 At least one edge must be added for the graph of $n$ to be connected.
-By focusing on $p^2 q r$, we immediately see that there are three options, corresponding to $M_1(q), \slame$ and $\qlame$:\drawunspace
+By focusing on $p^2 q r$, we immediately see that there are three options, corresponding to $\m1(q), \slame$ and $\qlame$:\drawunspace
 \input{fig-2}
 \drawunspace
 All that remains is to consider suitable subsets $\alpha$ and compute $g(\Gamma)$ by our earlier analysis of regular graphs:
@@ -222,7 +222,7 @@ All that remains is to consider suitable subsets $\alpha$ and compute $g(\Gamma)
 \end{itemize}
 We conclude that $g(n) > 7$.
 
-\scase{C.2} \emph{qrs has precisely two edges}.
+\scase{C.2} \emph{$qrs$ has precisely two edges}.
 We claim that $n$ is inadmissible as well.
 
 The graph of $qrs$ is \tikz[ww] \pic {twalk};.
@@ -230,7 +230,7 @@ At least one prime, say $v$, is connected with $p^2$.
 We need $g(p^2 v) = 3$, which implies the existence of an arrow $v \dashrightarrow p^2$ by \hthref{euppq}.
 
 Without loss of generality, we assume that $q < r < s$.
-We cannot have an arrow $r \dashrightarrow p^2$ because then the graph of $p^2 r s$ will be an $M_1(r)$ with $r > 3$.
+We cannot have an arrow $r \dashrightarrow p^2$ because then the graph of $p^2 r s$ will be an $\m1(r)$ with $r > 3$.
 If we have an arrow $q \dashrightarrow p^2$, we calculate $g_{\{p, s\}}(n) = 2g(qrs) + g(p^2 q r) - 2g(qr) = 6 + 6 - 4 = 8.$ If instead we have $s \dashrightarrow p^2$, we have $g_{\{q, p\}}(n) = g(p^2 r s) + 2g(qrs) - 2g(rs) = 7$.
 By the same reasoning, we conclude that $g(n) \ge 8$, completing the proof.
 
